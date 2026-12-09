@@ -12,15 +12,6 @@ if (menuButton && menuLinks) {
   });
 }
 
-// Select the membership plan chosen on the previous page.
-const planSelect = document.querySelector("#plan");
-if (planSelect) {
-  const selectedPlan = new URLSearchParams(window.location.search).get("plan");
-  if (["basic", "pro", "elite"].includes(selectedPlan)) {
-    planSelect.value = selectedPlan;
-  }
-}
-
 // Validate the demo forms without sending or storing personal information.
 const demoForm = document.querySelector("[data-demo]");
 if (demoForm) {
@@ -33,10 +24,10 @@ if (demoForm) {
     if (!demoForm.reportValidity()) return;
 
     if (demoForm.dataset.demo === "join") {
-      const plan = planSelect.options[planSelect.selectedIndex].textContent;
-      feedback.textContent = "Selected plan: " + plan + ". Demo only; no registration was sent.";
+      feedback.textContent = "Form completed. No registration was sent.";
     } else {
-      feedback.textContent = "Form checked. Demo only; no account was accessed.";
+      feedback.textContent =
+        "Form checked. Demo only; no account was accessed.";
       demoForm.querySelector("#password").value = "";
     }
   }

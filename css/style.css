@@ -3,9 +3,9 @@
   box-sizing: border-box;
 }
 :root {
-  --bg: #151618;
-  --panel: #222326;
-  --orange: #ff5918;
+  --bg: #121212;
+  --panel: #242424;
+  --orange: #c9a98d;
   --text: #f4f4f5;
   --muted: #a8a8ad;
   --border: #303136;
@@ -14,7 +14,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Verdana, sans-serif;
   line-height: 1.5;
   min-height: 100vh;
   display: flex;
@@ -107,8 +107,8 @@ header {
   transition: 0.2s;
 }
 .btn:hover {
-  background: #e8490a;
-  border-color: #e8490a;
+  background: #b18e72;
+  border-color: #b18e72;
 }
 .btn.small {
   padding: 8px 13px;
@@ -510,33 +510,33 @@ tbody tr:last-child td {
 /* Button hover effects */
 
 .btn {
-    transition: all 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 5px 20px #ff591860;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px #ff591860;
 }
 
 /* Program card effects */
 
 .program-card {
-    transition: all 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .program-card:hover {
-    transform: translateY(-7px);
-    border-color: #ff5918;
+  transform: translateY(-7px);
+  border-color: #ff5918;
 }
 
 /* Hero image effect */
 
 .hero-photo {
-    transition: transform 0.4s ease;
+  transition: transform 0.4s ease;
 }
 
 .hero-photo:hover {
-    transform: scale(1.03);
+  transform: scale(1.03);
 }
 
 /* Mobile menu, portrait photo and form feedback */
@@ -563,14 +563,46 @@ tbody tr:last-child td {
   padding-left: 10px;
 }
 @media (min-width: 651px) {
-  .menu-toggle { display: none; }
+  .menu-toggle {
+    display: none;
+  }
 }
 @media (max-width: 650px) {
-  .navlinks.is-collapsed { display: none; }
-  .navend { flex-wrap: wrap; }
-  .home-photo { height: 340px; }
+  .navlinks.is-collapsed {
+    display: none;
+  }
+  .navend {
+    flex-wrap: wrap;
+  }
+  .home-photo {
+    height: 340px;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
-  .btn, .program-card, .hero-photo { transition: none; }
-  .btn:hover, .program-card:hover, .hero-photo:hover { transform: none; }
+  .btn,
+  .program-card,
+  .hero-photo {
+    transition: none;
+  }
+  .btn:hover,
+  .program-card:hover,
+  .hero-photo:hover {
+    transform: none;
+  }
+}
+
+.form .remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.form .remember-me input {
+  width: 16px;
+  height: 16px;
+  accent-color: #c9a98d;
+  margin: 0;
+  padding: 0;
 }
