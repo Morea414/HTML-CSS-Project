@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "ritwickdey.LiveServer",
+    "formulahendry.auto-rename-tag",
+    "eamodio.gitlens",
+    "PKief.material-icon-theme"
+  ]
+}

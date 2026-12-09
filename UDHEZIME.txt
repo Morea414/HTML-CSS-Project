@@ -1,6 +1,10 @@
-IRONPULSE – 9 faqe HTML + nje CSS i perbashket
-1. Kopjo permbajtjen e ZIP-it brenda folderit ekzistues HTML-CSS-Project (mos fshi .git, README.md, .gitattributes).
-2. Hape index.html ne VS Code me Open with Live Server.
-3. Kliko menune per te kaluar nga nje faqe ne tjetren; logoja hap ballinen.
-4. Fotot jane prerje te vogla nga screenshot-i reference. Zevendesoi me fotografi me rezolucion me te larte me te njejtet emra.
-5. Trajneret, oraret, deshmite dhe regjistrimi jane shembuj. Formularët nuk dergojne te dhena dhe nuk kryejne pagesa.
+IRONPULSE – 9 faqe HTML, CSS dhe JavaScript
+
+1. Hape dosjen e projektit ne VS Code.
+2. Kliko me te djathten mbi index.html dhe zgjedh Open with Live Server.
+3. Ballina eshte e perbashket; faqet e tjera jane ne morea/ dhe ilea/.
+4. CSS dhe JavaScript jane te perbashket ne css/ dhe js/.
+5. Fotografite ekzistuese jane ruajtur. Kontrollo te drejtat e perdorimit para publikimit.
+6. Formularët jane demonstrues dhe nuk dergojne te dhena.
+7. Para punes bej git pull; pas ndryshimeve reale kontrollo git status, bej commit dhe push.
+8. Ndihma e AI duhet deklaruar sipas rregullave te lendes.

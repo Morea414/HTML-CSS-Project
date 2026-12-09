@@ -500,6 +500,9 @@ tbody tr:last-child td {
   .program-card img {
     width: 28%;
   }
+  .large-grid .program-card img {
+    width: 100%;
+  }
   .hero h1 {
     letter-spacing: -0.7px;
   }
@@ -534,4 +537,40 @@ tbody tr:last-child td {
 
 .hero-photo:hover {
     transform: scale(1.03);
+}
+
+/* Mobile menu, portrait photo and form feedback */
+.menu-toggle {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.menu-toggle[hidden] {
+  display: none;
+}
+.home-photo {
+  object-position: center 67%;
+}
+.form-feedback:empty {
+  display: none;
+}
+.form-feedback {
+  color: var(--text);
+  border-left: 3px solid var(--orange);
+  padding-left: 10px;
+}
+@media (min-width: 651px) {
+  .menu-toggle { display: none; }
+}
+@media (max-width: 650px) {
+  .navlinks.is-collapsed { display: none; }
+  .navend { flex-wrap: wrap; }
+  .home-photo { height: 340px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn, .program-card, .hero-photo { transition: none; }
+  .btn:hover, .program-card:hover, .hero-photo:hover { transform: none; }
 }
