@@ -1,4 +1,4 @@
-/* Shared design for all nine HTML pages */
+
 * {
   box-sizing: border-box;
 }
@@ -507,7 +507,7 @@ tbody tr:last-child td {
     letter-spacing: -0.7px;
   }
 }
-/* Button hover effects */
+
 
 .btn {
   transition: all 0.3s ease;
@@ -518,7 +518,7 @@ tbody tr:last-child td {
   box-shadow: 0 5px 20px #ff591860;
 }
 
-/* Program card effects */
+
 
 .program-card {
   transition: all 0.3s ease;
@@ -529,7 +529,7 @@ tbody tr:last-child td {
   border-color: #ff5918;
 }
 
-/* Hero image effect */
+
 
 .hero-photo {
   transition: transform 0.4s ease;
@@ -539,7 +539,7 @@ tbody tr:last-child td {
   transform: scale(1.03);
 }
 
-/* Mobile menu, portrait photo and form feedback */
+
 .menu-toggle {
   background: transparent;
   color: var(--text);
