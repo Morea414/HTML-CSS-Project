@@ -1,19 +1,22 @@
-# IronPulse – HTML, CSS and JavaScript
+# IronPulse Fitness Website
 
-Student frontend demo of a fictional fitness club. Nine linked HTML pages, one shared stylesheet and one shared JavaScript file.
+## Students
 
-## Project structure
+Morea Gashi
+Ilea Berisha
 
-- `index.html`: shared homepage
-- `morea/`: Programs, Membership and Sign In
-- `ilea/`: Trainers, Schedule, Testimonials, Join and About
-- `css/style.css`: shared design
-- `js/script.js`: mobile menu, membership selection and demo form validation
-- `images/`: shared photographs
-- `.vscode/`: recommended extensions and project settings
+## About the project
 
-This folder allocation follows the team's earlier proposed division of tasks, not a record of individual authorship. Confirm the exact folder convention with the instructor.
+IronPulse is a fitness website that presents
+gym programs, trainers, membership plans
+and workout schedules.
 
-Open the project folder in VS Code and use Open with Live Server on `index.html`. Forms are local demonstrations only; no real accounts, bookings, payments or data submissions are implemented. Trainers and testimonials are fictional examples. Verify image reuse permissions before publishing.
+## Technologies
 
-The initial project and structural revision were prepared with AI assistance; students should review, understand and disclose this assistance according to course rules.
+- HTML
+- CSS
+- JavaScript
+
+## How to open
+
+Open index.html with Live Server in VS Code.
